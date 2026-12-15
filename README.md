@@ -89,7 +89,7 @@ ________________________________________________________________________________
 <a href="https://hibernate.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg" alt="hibernate" width="40" height="40"/></a>
 <a href="https://swagger.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/swagger/85EA2D" alt="swagger-openapi" width="40" height="40"/></a>
 <a href="https://redis.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/redis/FF4438" alt="redis" width="40" height="40"/></a>
-<a href="https://www.oracle.com/database/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/oracle/F80000" alt="oracle-plsql" width="40" height="40"/></a>
+<a href="https://www.oracle.com/database/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" alt="oracle-plsql" width="40" height="40"/></a>
 <a href="https://github.com/pgvector/pgvector" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="pgvector" width="40" height="40"/></a>
 </p>
 
