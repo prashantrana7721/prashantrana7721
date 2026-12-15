@@ -95,7 +95,7 @@ ________________________________________________________________________________
 
 <h4>Messaging, Event-Driven Architecture And Workflow</h4>
 <p align="left">
-<a href="https://debezium.io/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Debezium-grey?style=for-the-badge" alt="debezium" width="40" height="40"/></a>
+<a href="https://debezium.io/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/debezium/FFCC00" alt="debezium" width="40" height="40"/></a>
 <a href="https://microservices.io/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Microservices-Architecture-blue?style=for-the-badge" alt="microservices" height="40"/></a>
 <a href="https://microservices.io/patterns/data/saga.html" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Saga-Pattern-6A5ACD?style=for-the-badge" alt="saga-pattern" height="40"/></a>
 <a href="https://microservices.io/patterns/data/transactional-outbox.html" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Transactional-Outbox-orange?style=for-the-badge" alt="transactional-outbox" height="40"/></a>
